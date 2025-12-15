@@ -1,0 +1,56 @@
+.nav-bar {
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    text-align: right;
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: #007bff;
+    background-color: #e0f0ff;
+    border: 1px solid #007bff;
+    padding: 5px 12px;
+    margin-left: 5px;
+    border-radius: 5px;
+}
+
+.nav-bar a.active {
+    background-color: #007bff;
+    color: white;
+}
+
+.status-list {
+    font-size: 16px;
+}
+
+.status-item {
+    display: flex; 
+    margin-bottom: 8px;
+    white-space: nowrap;
+}
+
+.status-item .label {
+    min-width: 200px; 
+    font-weight: bold;
+}
+
+.status-item .separator {
+    padding-right: 15px; 
+    color: #333;
+}
+
+.status-item .value {
+    white-space: normal; 
+    flex-grow: 1;
+}
+
+.explanation {
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+    padding: 0 30px; 
+    line-height: 1.5;
+}
+
+.explanation a {
+    color: #007bff;
+}

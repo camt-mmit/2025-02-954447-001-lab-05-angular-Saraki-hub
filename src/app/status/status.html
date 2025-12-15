@@ -1,0 +1,42 @@
+
+<div class="nav-bar">
+
+        <div class="status-list">
+            <div class="status-item">
+                <span class="label">Current Time</span>
+                <span class="separator">::</span>
+                <span class="value">{{ date }}</span>
+            </div>
+            
+            <div class="status-item">
+                <span class="label">User Agent</span>
+                <span class="separator">::</span>
+                <span class="value">{{ navigator.userAgent }}</span>
+            </div>
+
+            <div class="status-item">
+                <span class="label">Languages</span>
+                <span class="separator">::</span>
+                <span class="value">{{ navigator.language}}</span>
+            </div>
+
+            <div class="status-item">
+                <span class="label">Is Cookie Enabled?</span>
+                <span class="separator">::</span>
+                <span class="value">{{navigator.cookieEnabled}}</span>
+            </div>
+
+            <div class="status-item">
+                <span class="label">Logical Processors</span>
+                <span class="separator">::</span>
+                <span class="value">{{navigator.hardwareConcurrency}}</span>
+            </div>
+
+            <div class="status-item">
+                <span class="label">Max Touch Points</span>
+                <span class="separator">::</span>
+                <span class="value">{{navigator.maxTouchPoints}}</span>
+            </div>
+        </div>
+    </div>
+    
